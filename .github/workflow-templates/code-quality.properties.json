@@ -1,0 +1,7 @@
+{
+  "name": "Code Quality Workflow",
+  "description": "Enforce code quality with linting, type checking, and static analysis",
+  "iconName": "octicon code-review",
+  "categories": ["Code Quality", "CI"],
+  "filePatterns": ["package.json", ".eslintrc*", "tsconfig.json"]
+}

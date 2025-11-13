@@ -1,0 +1,7 @@
+{
+  "name": "CI Testing Workflow",
+  "description": "Comprehensive CI workflow with testing, linting, and building across multiple platforms and Node.js versions",
+  "iconName": "octicon check-circle",
+  "categories": ["Testing", "CI"],
+  "filePatterns": ["package.json", "package-lock.json"]
+}

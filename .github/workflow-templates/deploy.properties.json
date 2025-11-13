@@ -1,0 +1,7 @@
+{
+  "name": "Deployment Workflow",
+  "description": "Deploy to staging and production environments with smoke tests and rollback capabilities",
+  "iconName": "octicon rocket",
+  "categories": ["Deployment", "CD"],
+  "filePatterns": ["package.json"]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Security Scanning Workflow",
+  "description": "Comprehensive security scanning including CodeQL, dependency vulnerabilities, secrets, and container scanning",
+  "iconName": "octicon shield-check",
+  "categories": ["Security", "CI"],
+  "filePatterns": ["package.json", "Dockerfile"]
+}

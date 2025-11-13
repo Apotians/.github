@@ -1,0 +1,94 @@
+labels: [question]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Ask a Question
+
+        Have a question? Ask here and the community will help!
+
+        **Before asking:**
+        - Search existing discussions and issues
+        - Check the documentation
+        - Review the FAQs
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your Question
+      description: What would you like to know?
+      placeholder: How do I...?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Provide background information
+      placeholder: I'm trying to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-tried
+    attributes:
+      label: What Have You Tried?
+      description: What attempts have you made to solve this?
+      placeholder: |
+        1. I tried...
+        2. I looked at...
+        3. I searched for...
+
+  - type: textarea
+    id: code-sample
+    attributes:
+      label: Code Sample
+      description: Relevant code snippets (if applicable)
+      placeholder: |
+        ```javascript
+        // Your code here
+        ```
+      render: markdown
+
+  - type: textarea
+    id: error-message
+    attributes:
+      label: Error Message
+      description: Any error messages or unexpected behavior?
+      placeholder: Error: ...
+      render: shell
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Your environment details
+      placeholder: |
+        - OS: Ubuntu 22.04
+        - Node.js: 20.10.0
+        - Package version: 1.2.3
+      value: |
+        - OS:
+        - Version:
+        - Browser (if applicable):
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Outcome
+      description: What did you expect to happen?
+      placeholder: I expected...
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched existing issues and discussions
+          required: true
+        - label: I have checked the documentation
+          required: true
+        - label: I have provided all relevant information
+          required: true

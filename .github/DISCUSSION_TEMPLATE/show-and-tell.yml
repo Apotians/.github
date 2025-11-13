@@ -1,0 +1,85 @@
+labels: [show-and-tell]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Show and Tell
+
+        Share what you've built with our projects! We love seeing what the community creates.
+
+  - type: input
+    id: title
+    attributes:
+      label: Project Title
+      description: What's the name of your project?
+      placeholder: My Awesome Project
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Tell us about what you built
+      placeholder: I built a...
+    validations:
+      required: true
+
+  - type: textarea
+    id: tech-stack
+    attributes:
+      label: Tech Stack
+      description: What technologies and Apotians projects did you use?
+      placeholder: |
+        - Apotians/project-name
+        - React
+        - Node.js
+    validations:
+      required: true
+
+  - type: input
+    id: demo-url
+    attributes:
+      label: Demo URL
+      description: Link to a live demo (if available)
+      placeholder: https://...
+
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      description: Link to your code repository (if public)
+      placeholder: https://github.com/...
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or Videos
+      description: Show us what it looks like!
+      placeholder: Drag and drop images or paste URLs here...
+
+  - type: textarea
+    id: challenges
+    attributes:
+      label: Challenges & Solutions
+      description: What challenges did you face and how did you overcome them?
+      placeholder: I struggled with... and solved it by...
+
+  - type: textarea
+    id: learnings
+    attributes:
+      label: What You Learned
+      description: What did you learn while building this?
+      placeholder: I learned that...
+
+  - type: checkboxes
+    id: feedback
+    attributes:
+      label: What are you looking for?
+      description: What kind of feedback or help are you seeking?
+      options:
+        - label: General feedback
+        - label: Technical advice
+        - label: Collaboration opportunities
+        - label: Just sharing!

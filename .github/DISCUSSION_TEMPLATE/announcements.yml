@@ -1,0 +1,56 @@
+labels: [announcement]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Project Announcement
+
+        Use this template to share important project announcements with the community.
+
+  - type: textarea
+    id: announcement
+    attributes:
+      label: Announcement
+      description: What would you like to announce?
+      placeholder: We're excited to share...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Announcement Type
+      description: What type of announcement is this?
+      options:
+        - New Release
+        - New Feature
+        - Breaking Change
+        - Deprecation Notice
+        - Security Update
+        - Community News
+        - Event
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Provide additional details about this announcement
+      placeholder: Additional information...
+
+  - type: textarea
+    id: action-required
+    attributes:
+      label: Action Required
+      description: Is there any action required from the community?
+      placeholder: Users should...
+
+  - type: input
+    id: related-links
+    attributes:
+      label: Related Links
+      description: Links to documentation, PRs, issues, etc.
+      placeholder: https://...

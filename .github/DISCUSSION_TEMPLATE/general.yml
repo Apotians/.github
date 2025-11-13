@@ -1,0 +1,78 @@
+labels: [discussion]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## General Discussion
+
+        Start a general discussion about the project, community, or anything related!
+
+  - type: input
+    id: title
+    attributes:
+      label: Discussion Title
+      description: A clear, concise title for your discussion
+      placeholder: Let's talk about...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Discussion Category
+      description: What topic does this relate to?
+      options:
+        - General
+        - Documentation
+        - Performance
+        - Best Practices
+        - Community
+        - Project Governance
+        - Roadmap
+        - Design
+        - API Design
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: content
+    attributes:
+      label: Discussion Content
+      description: What would you like to discuss?
+      placeholder: I'd like to discuss...
+    validations:
+      required: true
+
+  - type: textarea
+    id: why-important
+    attributes:
+      label: Why is this Important?
+      description: Why should the community care about this topic?
+      placeholder: This is important because...
+
+  - type: textarea
+    id: questions
+    attributes:
+      label: Questions for the Community
+      description: Any specific questions you'd like answered?
+      placeholder: |
+        1. What do you think about...?
+        2. How would you approach...?
+
+  - type: textarea
+    id: related-links
+    attributes:
+      label: Related Links
+      description: Links to relevant resources, discussions, or issues
+      placeholder: |
+        - https://...
+        - https://...
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Any other context or information?
+      placeholder: Additional information...

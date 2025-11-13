@@ -1,0 +1,7 @@
+{
+  "name": "Release Workflow",
+  "description": "Automated release workflow for publishing to NPM, creating GitHub releases, and publishing Docker images",
+  "iconName": "octicon package",
+  "categories": ["Deployment", "Release"],
+  "filePatterns": ["package.json"]
+}
