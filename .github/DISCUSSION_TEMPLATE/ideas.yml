@@ -1,0 +1,71 @@
+labels: [idea, discussion]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Share Your Ideas
+
+        Have an idea for the project? Share it here and let's discuss it with the community!
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your Idea
+      description: Describe your idea
+      placeholder: I think we should...
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Opportunity
+      description: What problem does this solve or what opportunity does it create?
+      placeholder: This would help with...
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed Solution
+      description: How would you implement this idea?
+      placeholder: We could...
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative Approaches
+      description: Are there other ways to achieve this?
+      placeholder: Alternatively, we could...
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      description: How big is this idea?
+      options:
+        - Small - Quick win
+        - Medium - Moderate effort
+        - Large - Major undertaking
+        - Extra Large - Long-term initiative
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Contribution
+      description: Can you help with this?
+      options:
+        - label: I can help implement this idea
+        - label: I can help test this idea
+        - label: I can help document this idea
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Any other context or examples?
+      placeholder: Examples from other projects...

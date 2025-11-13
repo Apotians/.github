@@ -1,0 +1,193 @@
+# Dependabot Configuration
+#
+# This file configures Dependabot to automatically check for dependency updates
+# and create pull requests to keep dependencies up to date and secure.
+#
+# Documentation: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
+
+version: 2
+
+updates:
+  # Enable version updates for npm (Node.js/JavaScript)
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "America/New_York"
+    open-pull-requests-limit: 10
+    reviewers:
+      - "Apotians/maintainers"
+    assignees:
+      - "Apotians/maintainers"
+    labels:
+      - "dependencies"
+      - "npm"
+    commit-message:
+      prefix: "chore"
+      prefix-development: "chore"
+      include: "scope"
+    # Group related updates together
+    groups:
+      production-dependencies:
+        patterns:
+          - "*"
+        exclude-patterns:
+          - "*dev"
+          - "@types/*"
+      development-dependencies:
+        patterns:
+          - "*dev"
+          - "@types/*"
+    # Security updates for vulnerable dependencies
+    versioning-strategy: increase-if-necessary
+
+  # Enable version updates for GitHub Actions
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "America/New_York"
+    open-pull-requests-limit: 5
+    reviewers:
+      - "Apotians/maintainers"
+    labels:
+      - "dependencies"
+      - "github-actions"
+    commit-message:
+      prefix: "ci"
+      include: "scope"
+
+  # Enable version updates for Docker
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "America/New_York"
+    open-pull-requests-limit: 5
+    reviewers:
+      - "Apotians/maintainers"
+    labels:
+      - "dependencies"
+      - "docker"
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+
+  # Enable version updates for pip (Python)
+  # Uncomment if you have Python projects
+  # - package-ecosystem: "pip"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #     day: "monday"
+  #     time: "09:00"
+  #   open-pull-requests-limit: 5
+  #   reviewers:
+  #     - "Apotians/maintainers"
+  #   labels:
+  #     - "dependencies"
+  #     - "python"
+
+  # Enable version updates for Bundler (Ruby)
+  # Uncomment if you have Ruby projects
+  # - package-ecosystem: "bundler"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #     day: "monday"
+  #     time: "09:00"
+  #   open-pull-requests-limit: 5
+  #   reviewers:
+  #     - "Apotians/maintainers"
+  #   labels:
+  #     - "dependencies"
+  #     - "ruby"
+
+  # Enable version updates for Cargo (Rust)
+  # Uncomment if you have Rust projects
+  # - package-ecosystem: "cargo"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #     day: "monday"
+  #     time: "09:00"
+  #   open-pull-requests-limit: 5
+  #   reviewers:
+  #     - "Apotians/maintainers"
+  #   labels:
+  #     - "dependencies"
+  #     - "rust"
+
+  # Enable version updates for Composer (PHP)
+  # Uncomment if you have PHP projects
+  # - package-ecosystem: "composer"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #     day: "monday"
+  #     time: "09:00"
+  #   open-pull-requests-limit: 5
+  #   reviewers:
+  #     - "Apotians/maintainers"
+  #   labels:
+  #     - "dependencies"
+  #     - "php"
+
+  # Enable version updates for Go modules
+  # Uncomment if you have Go projects
+  # - package-ecosystem: "gomod"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #     day: "monday"
+  #     time: "09:00"
+  #   open-pull-requests-limit: 5
+  #   reviewers:
+  #     - "Apotians/maintainers"
+  #   labels:
+  #     - "dependencies"
+  #     - "go"
+
+  # Enable version updates for Maven (Java)
+  # Uncomment if you have Java/Maven projects
+  # - package-ecosystem: "maven"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #     day: "monday"
+  #     time: "09:00"
+  #   open-pull-requests-limit: 5
+  #   reviewers:
+  #     - "Apotians/maintainers"
+  #   labels:
+  #     - "dependencies"
+  #     - "java"
+
+  # Enable version updates for Gradle (Java/Kotlin)
+  # Uncomment if you have Java/Kotlin/Gradle projects
+  # - package-ecosystem: "gradle"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #     day: "monday"
+  #     time: "09:00"
+  #   open-pull-requests-limit: 5
+  #   reviewers:
+  #     - "Apotians/maintainers"
+  #   labels:
+  #     - "dependencies"
+  #     - "java"
+
+# Configuration Notes:
+# - Dependabot will create PRs for dependency updates based on the schedule
+# - Security updates are checked more frequently (daily by default)
+# - You can configure allowed or ignored updates in individual configs
+# - Adjust open-pull-requests-limit based on your team's capacity
+# - Update reviewers and assignees to match your team structure
+# - Consider using groups to reduce PR noise

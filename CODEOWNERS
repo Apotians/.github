@@ -1,0 +1,218 @@
+# CODEOWNERS - Default Code Ownership for Apotians Organization
+#
+# This file defines default code ownership for the entire organization.
+# Individual repositories can override these defaults with their own CODEOWNERS files.
+#
+# Documentation: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+#
+# How it works:
+# - Lines starting with # are comments
+# - Each line is a file pattern followed by one or more owners
+# - Owners can be users (@username) or teams (@org/team-name)
+# - Last matching pattern takes precedence
+# - Code owners are automatically requested for review when someone opens a PR
+
+# =============================================================================
+# Default Owners
+# =============================================================================
+
+# Default owners for everything in the repo
+# These users will be requested for review unless a later match takes precedence
+* @Apotians/maintainers
+
+# =============================================================================
+# Community Health Files
+# =============================================================================
+
+# Code of Conduct and community guidelines
+CODE_OF_CONDUCT.md @Apotians/maintainers @Apotians/community-managers
+CONTRIBUTING.md @Apotians/maintainers @Apotians/community-managers
+SECURITY.md @Apotians/maintainers @Apotians/security-team
+SUPPORT.md @Apotians/maintainers @Apotians/community-managers
+
+# =============================================================================
+# Configuration Files
+# =============================================================================
+
+# GitHub configuration files
+/.github/ @Apotians/maintainers
+/.github/workflows/ @Apotians/maintainers @Apotians/devops-team
+/.github/ISSUE_TEMPLATE/ @Apotians/maintainers @Apotians/community-managers
+/.github/FUNDING.yml @Apotians/maintainers
+/.github/dependabot.yml @Apotians/maintainers @Apotians/security-team
+
+# Git configuration
+.gitignore @Apotians/maintainers
+.gitattributes @Apotians/maintainers
+
+# Editor configuration
+.editorconfig @Apotians/maintainers
+.vscode/ @Apotians/maintainers
+.idea/ @Apotians/maintainers
+
+# =============================================================================
+# Documentation
+# =============================================================================
+
+# Documentation files
+README.md @Apotians/maintainers @Apotians/documentation-team
+*.md @Apotians/documentation-team
+/docs/ @Apotians/documentation-team
+/wiki/ @Apotians/documentation-team
+
+# =============================================================================
+# Source Code (Example patterns - uncomment and customize as needed)
+# =============================================================================
+
+# Frontend code
+# /src/components/ @Apotians/frontend-team
+# /src/pages/ @Apotians/frontend-team
+# /src/styles/ @Apotians/frontend-team
+# *.css @Apotians/frontend-team
+# *.scss @Apotians/frontend-team
+# *.tsx @Apotians/frontend-team
+# *.jsx @Apotians/frontend-team
+
+# Backend code
+# /src/api/ @Apotians/backend-team
+# /src/services/ @Apotians/backend-team
+# /src/models/ @Apotians/backend-team
+# /src/controllers/ @Apotians/backend-team
+
+# Database
+# /migrations/ @Apotians/backend-team @Apotians/database-team
+# /seeds/ @Apotians/backend-team @Apotians/database-team
+# *.sql @Apotians/database-team
+
+# =============================================================================
+# Testing
+# =============================================================================
+
+# Test files
+# /tests/ @Apotians/qa-team
+# /test/ @Apotians/qa-team
+# *.test.ts @Apotians/qa-team
+# *.test.js @Apotians/qa-team
+# *.spec.ts @Apotians/qa-team
+# *.spec.js @Apotians/qa-team
+
+# Test configuration
+# jest.config.js @Apotians/qa-team
+# vitest.config.ts @Apotians/qa-team
+# cypress.config.js @Apotians/qa-team
+
+# =============================================================================
+# CI/CD and DevOps
+# =============================================================================
+
+# GitHub Actions workflows
+/.github/workflows/ @Apotians/devops-team
+
+# Docker
+Dockerfile @Apotians/devops-team
+docker-compose.yml @Apotians/devops-team
+.dockerignore @Apotians/devops-team
+
+# Kubernetes
+# /k8s/ @Apotians/devops-team
+# *.yaml @Apotians/devops-team
+
+# Terraform
+# /terraform/ @Apotians/devops-team
+# *.tf @Apotians/devops-team
+
+# =============================================================================
+# Dependencies and Package Management
+# =============================================================================
+
+# Node.js
+package.json @Apotians/maintainers
+package-lock.json @Apotians/maintainers
+yarn.lock @Apotians/maintainers
+pnpm-lock.yaml @Apotians/maintainers
+
+# Python
+# requirements.txt @Apotians/maintainers
+# Pipfile @Apotians/maintainers
+# Pipfile.lock @Apotians/maintainers
+# pyproject.toml @Apotians/maintainers
+# poetry.lock @Apotians/maintainers
+
+# Ruby
+# Gemfile @Apotians/maintainers
+# Gemfile.lock @Apotians/maintainers
+
+# =============================================================================
+# Build and Tooling Configuration
+# =============================================================================
+
+# TypeScript
+tsconfig.json @Apotians/maintainers
+tsconfig.*.json @Apotians/maintainers
+
+# Linting and formatting
+.eslintrc* @Apotians/maintainers
+.prettierrc* @Apotians/maintainers
+.stylelintrc* @Apotians/maintainers
+
+# Build tools
+vite.config.ts @Apotians/maintainers
+webpack.config.js @Apotians/maintainers
+rollup.config.js @Apotians/maintainers
+esbuild.config.js @Apotians/maintainers
+
+# Babel
+.babelrc @Apotians/maintainers
+babel.config.js @Apotians/maintainers
+
+# =============================================================================
+# Security
+# =============================================================================
+
+# Security-related files
+SECURITY.md @Apotians/security-team
+/.github/workflows/*security* @Apotians/security-team
+
+# =============================================================================
+# License and Legal
+# =============================================================================
+
+LICENSE @Apotians/maintainers
+LICENSE.md @Apotians/maintainers
+NOTICE @Apotians/maintainers
+
+# =============================================================================
+# Special Files
+# =============================================================================
+
+# This CODEOWNERS file itself
+CODEOWNERS @Apotians/maintainers
+
+# Organization profile
+/profile/ @Apotians/maintainers @Apotians/community-managers
+
+# =============================================================================
+# Instructions for Repository Owners
+# =============================================================================
+#
+# To customize CODEOWNERS for your specific repository:
+#
+# 1. Copy this file to your repository root or .github/ directory
+# 2. Uncomment and modify the patterns that apply to your project
+# 3. Add repository-specific patterns and owners
+# 4. Update team names to match your organization structure
+# 5. Test by creating a PR and verifying the correct reviewers are assigned
+#
+# Pattern examples:
+# - * matches all files
+# - *.js matches all JavaScript files
+# - /path/to/dir/ matches files in a specific directory
+# - docs/*.md matches markdown files in docs directory
+# - **/*.ts matches TypeScript files anywhere
+#
+# Owner examples:
+# - @username for individual GitHub users
+# - @org/team-name for GitHub teams
+# - email@example.com for external collaborators (enterprise only)
+#
+# =============================================================================

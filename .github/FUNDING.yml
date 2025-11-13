@@ -1,0 +1,60 @@
+# Funding Configuration for Apotians Organization
+#
+# This file configures sponsorship buttons that appear in your GitHub repository.
+# Remove or comment out any platforms you don't use.
+#
+# Documentation: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
+
+# GitHub Sponsors
+# Replace with your GitHub Sponsors username or organization
+github: [Apotians]
+
+# Patreon
+# Replace with a single Patreon username
+# patreon: your_patreon_username
+
+# Open Collective
+# Replace with a single Open Collective username
+# open_collective: apotians
+
+# Ko-fi
+# Replace with a single Ko-fi username
+# ko_fi: your_kofi_username
+
+# Tidelift
+# Replace with a single Tidelift platform-name/package-name e.g., npm/babel
+# tidelift: npm/package-name
+
+# Community Bridge
+# Replace with a single Community Bridge project-name e.g., cloud-foundry
+# community_bridge: project-name
+
+# Liberapay
+# Replace with a single Liberapay username
+# liberapay: your_liberapay_username
+
+# IssueHunt
+# Replace with a single IssueHunt username
+# issuehunt: your_issuehunt_username
+
+# Otechie
+# Replace with a single Otechie username
+# otechie: your_otechie_username
+
+# LFX Crowdfunding (formerly CommunityBridge)
+# Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry
+# lfx_crowdfunding: project-name
+
+# Custom URLs
+# Add up to 4 custom sponsorship URLs
+# custom: ['https://www.paypal.me/yourusername', 'https://www.buymeacoffee.com/yourusername']
+
+# Buy Me A Coffee
+# Replace with a single Buy Me A Coffee username
+# custom: ['https://www.buymeacoffee.com/yourusername']
+
+# Instructions:
+# 1. Uncomment and configure the platforms you use
+# 2. Remove or keep commented the platforms you don't use
+# 3. Ensure usernames are correct and accounts are set up
+# 4. Test the sponsor button appears correctly in your repositories

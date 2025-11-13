@@ -1,0 +1,79 @@
+name: Question
+description: Ask a question about the project
+title: "[Question]: "
+labels: ["question"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have a question? We're here to help! Please fill out the form below.
+
+        **Note:** For general discussions, consider using GitHub Discussions instead.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your Question
+      description: What would you like to know?
+      placeholder: How do I...?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Provide any relevant context or background information
+      placeholder: I'm trying to accomplish...
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: What Have You Tried?
+      description: Have you attempted to solve this yourself? What have you tried?
+      placeholder: |
+        1. I tried...
+        2. I looked at...
+        3. I searched for...
+
+  - type: textarea
+    id: code
+    attributes:
+      label: Relevant Code or Configuration
+      description: If applicable, share relevant code snippets or configuration
+      placeholder: Paste your code here...
+      render: shell
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: If relevant, provide details about your environment
+      placeholder: |
+        - OS: [e.g., Ubuntu 22.04]
+        - Version: [e.g., 1.2.3]
+      value: |
+        - OS:
+        - Version:
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information
+      description: Anything else you'd like to add?
+      placeholder: Any additional information...
+
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Pre-submission Checklist
+      description: Before submitting, please confirm you've done the following
+      options:
+        - label: I have searched existing issues and discussions
+          required: true
+        - label: I have checked the documentation
+          required: true
+        - label: I agree to follow this project's Code of Conduct
+          required: true
